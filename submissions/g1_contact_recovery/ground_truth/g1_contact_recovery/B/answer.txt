@@ -1,0 +1,26 @@
+g1_contact_recovery/B | Hand and foot contact onsets. Video frame numbers start at zero.
+Rebuild from pairs.csv using the method in evidence.md and check the states against contact_500hz.csv.
+Only frame and part are scored. onset_ms is the original onset time.
+
+frame	part	onset_ms
+21	RF	406
+44	RH	864
+50	LF	988
+66	RF	1308
+98	LF	1956
+107	RF	2138
+117	LF	2336
+122	LF	2438
+127	RF	2522
+131	RH	2604
+141	LF	2806
+145	RH	2900
+156	LH	3112
+163	RF	3260
+176	LF	3518
+187	LF	3730
+210	LF	4194
+212	RF	4228
+214	RH	4276
+255	LF	5090
+276	LF	5518

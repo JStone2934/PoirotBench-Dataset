@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "g1_contact_recovery/A",
+    "points": 100,
+    "answer": {
+      "events": [
+        {
+          "part": "RF",
+          "frame": 10
+        },
+        {
+          "part": "RH",
+          "frame": 27
+        },
+        {
+          "part": "LF",
+          "frame": 36
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RF",
+          "frame": 46
+        },
+        {
+          "part": "LF",
+          "frame": 62
+        },
+        {
+          "part": "LF",
+          "frame": 70
+        },
+        {
+          "part": "RH",
+          "frame": 95
+        },
+        {
+          "part": "LF",
+          "frame": 103
+        },
+        {
+          "part": "LH",
+          "frame": 109
+        },
+        {
+          "part": "LH",
+          "frame": 119
+        },
+        {
+          "part": "LF",
+          "frame": 126
+        },
+        {
+          "part": "RH",
+          "frame": 130
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "RF",
+          "frame": 139
+        },
+        {
+          "part": "RH",
+          "frame": 173
+        },
+        {
+          "part": "RF",
+          "frame": 186
+        },
+        {
+          "part": "LF",
+          "frame": 190
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RH",
+          "frame": 223
+        },
+        {
+          "part": "LF",
+          "frame": 228
+        },
+        {
+          "part": "LF",
+          "frame": 249
+        },
+        {
+          "part": "LF",
+          "frame": 280
+        }
+      ]
+    },
+    "why": "All reference events are matched at both tolerances."
+  },
+  {
+    "id": "g1_contact_recovery/A",
+    "points": 50,
+    "answer": {
+      "events": [
+        {
+          "part": "RF",
+          "frame": 10
+        },
+        {
+          "part": "RF",
+          "frame": 10
+        },
+        {
+          "part": "RF",
+          "frame": 10
+        },
+        {
+          "part": "RH",
+          "frame": 27
+        },
+        {
+          "part": "RH",
+          "frame": 27
+        },
+        {
+          "part": "RH",
+          "frame": 27
+        },
+        {
+          "part": "LF",
+          "frame": 36
+        },
+        {
+          "part": "LF",
+          "frame": 36
+        },
+        {
+          "part": "LF",
+          "frame": 36
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RF",
+          "frame": 46
+        },
+        {
+          "part": "RF",
+          "frame": 46
+        },
+        {
+          "part": "RF",
+          "frame": 46
+        },
+        {
+          "part": "LF",
+          "frame": 62
+        },
+        {
+          "part": "LF",
+          "frame": 62
+        },
+        {
+          "part": "LF",
+          "frame": 62
+        },
+        {
+          "part": "LF",
+          "frame": 70
+        },
+        {
+          "part": "LF",
+          "frame": 70
+        },
+        {
+          "part": "LF",
+          "frame": 70
+        },
+        {
+          "part": "RH",
+          "frame": 95
+        },
+        {
+          "part": "RH",
+          "frame": 95
+        },
+        {
+          "part": "RH",
+          "frame": 95
+        },
+        {
+          "part": "LF",
+          "frame": 103
+        },
+        {
+          "part": "LF",
+          "frame": 103
+        },
+        {
+          "part": "LF",
+          "frame": 103
+        },
+        {
+          "part": "LH",
+          "frame": 109
+        },
+        {
+          "part": "LH",
+          "frame": 109
+        },
+        {
+          "part": "LH",
+          "frame": 109
+        },
+        {
+          "part": "LH",
+          "frame": 119
+        },
+        {
+          "part": "LH",
+          "frame": 119
+        },
+        {
+          "part": "LH",
+          "frame": 119
+        },
+        {
+          "part": "LF",
+          "frame": 126
+        },
+        {
+          "part": "LF",
+          "frame": 126
+        },
+        {
+          "part": "LF",
+          "frame": 126
+        },
+        {
+          "part": "RH",
+          "frame": 130
+        },
+        {
+          "part": "RH",
+          "frame": 130
+        },
+        {
+          "part": "RH",
+          "frame": 130
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "RF",
+          "frame": 139
+        },
+        {
+          "part": "RF",
+          "frame": 139
+        },
+        {
+          "part": "RF",
+          "frame": 139
+        },
+        {
+          "part": "RH",
+          "frame": 173
+        },
+        {
+          "part": "RH",
+          "frame": 173
+        },
+        {
+          "part": "RH",
+          "frame": 173
+        },
+        {
+          "part": "RF",
+          "frame": 186
+        },
+        {
+          "part": "RF",
+          "frame": 186
+        },
+        {
+          "part": "RF",
+          "frame": 186
+        },
+        {
+          "part": "LF",
+          "frame": 190
+        },
+        {
+          "part": "LF",
+          "frame": 190
+        },
+        {
+          "part": "LF",
+          "frame": 190
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RH",
+          "frame": 223
+        },
+        {
+          "part": "RH",
+          "frame": 223
+        },
+        {
+          "part": "RH",
+          "frame": 223
+        },
+        {
+          "part": "LF",
+          "frame": 228
+        },
+        {
+          "part": "LF",
+          "frame": 228
+        },
+        {
+          "part": "LF",
+          "frame": 228
+        },
+        {
+          "part": "LF",
+          "frame": 249
+        },
+        {
+          "part": "LF",
+          "frame": 249
+        },
+        {
+          "part": "LF",
+          "frame": 249
+        },
+        {
+          "part": "LF",
+          "frame": 280
+        },
+        {
+          "part": "LF",
+          "frame": 280
+        },
+        {
+          "part": "LF",
+          "frame": 280
+        }
+      ]
+    },
+    "why": "Triplicating each event gives precision 1/3 and recall 1, hence F1 of 1/2 at both tolerances."
+  },
+  {
+    "id": "g1_contact_recovery/A",
+    "points": 0,
+    "answer": {
+      "events": []
+    },
+    "why": "All reference events are missed."
+  },
+  {
+    "id": "g1_contact_recovery/B",
+    "points": 100,
+    "answer": {
+      "events": [
+        {
+          "part": "RF",
+          "frame": 21
+        },
+        {
+          "part": "RH",
+          "frame": 44
+        },
+        {
+          "part": "LF",
+          "frame": 50
+        },
+        {
+          "part": "RF",
+          "frame": 66
+        },
+        {
+          "part": "LF",
+          "frame": 98
+        },
+        {
+          "part": "RF",
+          "frame": 107
+        },
+        {
+          "part": "LF",
+          "frame": 117
+        },
+        {
+          "part": "LF",
+          "frame": 122
+        },
+        {
+          "part": "RF",
+          "frame": 127
+        },
+        {
+          "part": "RH",
+          "frame": 131
+        },
+        {
+          "part": "LF",
+          "frame": 141
+        },
+        {
+          "part": "RH",
+          "frame": 145
+        },
+        {
+          "part": "LH",
+          "frame": 156
+        },
+        {
+          "part": "RF",
+          "frame": 163
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "LF",
+          "frame": 187
+        },
+        {
+          "part": "LF",
+          "frame": 210
+        },
+        {
+          "part": "RF",
+          "frame": 212
+        },
+        {
+          "part": "RH",
+          "frame": 214
+        },
+        {
+          "part": "LF",
+          "frame": 255
+        },
+        {
+          "part": "LF",
+          "frame": 276
+        }
+      ]
+    },
+    "why": "All reference events are matched at both tolerances."
+  },
+  {
+    "id": "g1_contact_recovery/B",
+    "points": 50,
+    "answer": {
+      "events": [
+        {
+          "part": "RF",
+          "frame": 21
+        },
+        {
+          "part": "RF",
+          "frame": 21
+        },
+        {
+          "part": "RF",
+          "frame": 21
+        },
+        {
+          "part": "RH",
+          "frame": 44
+        },
+        {
+          "part": "RH",
+          "frame": 44
+        },
+        {
+          "part": "RH",
+          "frame": 44
+        },
+        {
+          "part": "LF",
+          "frame": 50
+        },
+        {
+          "part": "LF",
+          "frame": 50
+        },
+        {
+          "part": "LF",
+          "frame": 50
+        },
+        {
+          "part": "RF",
+          "frame": 66
+        },
+        {
+          "part": "RF",
+          "frame": 66
+        },
+        {
+          "part": "RF",
+          "frame": 66
+        },
+        {
+          "part": "LF",
+          "frame": 98
+        },
+        {
+          "part": "LF",
+          "frame": 98
+        },
+        {
+          "part": "LF",
+          "frame": 98
+        },
+        {
+          "part": "RF",
+          "frame": 107
+        },
+        {
+          "part": "RF",
+          "frame": 107
+        },
+        {
+          "part": "RF",
+          "frame": 107
+        },
+        {
+          "part": "LF",
+          "frame": 117
+        },
+        {
+          "part": "LF",
+          "frame": 117
+        },
+        {
+          "part": "LF",
+          "frame": 117
+        },
+        {
+          "part": "LF",
+          "frame": 122
+        },
+        {
+          "part": "LF",
+          "frame": 122
+        },
+        {
+          "part": "LF",
+          "frame": 122
+        },
+        {
+          "part": "RF",
+          "frame": 127
+        },
+        {
+          "part": "RF",
+          "frame": 127
+        },
+        {
+          "part": "RF",
+          "frame": 127
+        },
+        {
+          "part": "RH",
+          "frame": 131
+        },
+        {
+          "part": "RH",
+          "frame": 131
+        },
+        {
+          "part": "RH",
+          "frame": 131
+        },
+        {
+          "part": "LF",
+          "frame": 141
+        },
+        {
+          "part": "LF",
+          "frame": 141
+        },
+        {
+          "part": "LF",
+          "frame": 141
+        },
+        {
+          "part": "RH",
+          "frame": 145
+        },
+        {
+          "part": "RH",
+          "frame": 145
+        },
+        {
+          "part": "RH",
+          "frame": 145
+        },
+        {
+          "part": "LH",
+          "frame": 156
+        },
+        {
+          "part": "LH",
+          "frame": 156
+        },
+        {
+          "part": "LH",
+          "frame": 156
+        },
+        {
+          "part": "RF",
+          "frame": 163
+        },
+        {
+          "part": "RF",
+          "frame": 163
+        },
+        {
+          "part": "RF",
+          "frame": 163
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "LF",
+          "frame": 187
+        },
+        {
+          "part": "LF",
+          "frame": 187
+        },
+        {
+          "part": "LF",
+          "frame": 187
+        },
+        {
+          "part": "LF",
+          "frame": 210
+        },
+        {
+          "part": "LF",
+          "frame": 210
+        },
+        {
+          "part": "LF",
+          "frame": 210
+        },
+        {
+          "part": "RF",
+          "frame": 212
+        },
+        {
+          "part": "RF",
+          "frame": 212
+        },
+        {
+          "part": "RF",
+          "frame": 212
+        },
+        {
+          "part": "RH",
+          "frame": 214
+        },
+        {
+          "part": "RH",
+          "frame": 214
+        },
+        {
+          "part": "RH",
+          "frame": 214
+        },
+        {
+          "part": "LF",
+          "frame": 255
+        },
+        {
+          "part": "LF",
+          "frame": 255
+        },
+        {
+          "part": "LF",
+          "frame": 255
+        },
+        {
+          "part": "LF",
+          "frame": 276
+        },
+        {
+          "part": "LF",
+          "frame": 276
+        },
+        {
+          "part": "LF",
+          "frame": 276
+        }
+      ]
+    },
+    "why": "Triplicating each event gives precision 1/3 and recall 1, hence F1 of 1/2 at both tolerances."
+  },
+  {
+    "id": "g1_contact_recovery/B",
+    "points": 0,
+    "answer": {
+      "events": []
+    },
+    "why": "All reference events are missed."
+  },
+  {
+    "id": "g1_contact_recovery/C",
+    "points": 100,
+    "answer": {
+      "events": [
+        {
+          "part": "RF",
+          "frame": 13
+        },
+        {
+          "part": "LF",
+          "frame": 33
+        },
+        {
+          "part": "LH",
+          "frame": 36
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RF",
+          "frame": 57
+        },
+        {
+          "part": "RH",
+          "frame": 58
+        },
+        {
+          "part": "LH",
+          "frame": 61
+        },
+        {
+          "part": "LF",
+          "frame": 95
+        },
+        {
+          "part": "LF",
+          "frame": 132
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "RH",
+          "frame": 142
+        },
+        {
+          "part": "LF",
+          "frame": 143
+        },
+        {
+          "part": "LH",
+          "frame": 147
+        },
+        {
+          "part": "RF",
+          "frame": 156
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "RF",
+          "frame": 188
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RF",
+          "frame": 211
+        },
+        {
+          "part": "LF",
+          "frame": 216
+        },
+        {
+          "part": "LF",
+          "frame": 257
+        },
+        {
+          "part": "LF",
+          "frame": 279
+        }
+      ]
+    },
+    "why": "All reference events are matched at both tolerances."
+  },
+  {
+    "id": "g1_contact_recovery/C",
+    "points": 50,
+    "answer": {
+      "events": [
+        {
+          "part": "RF",
+          "frame": 13
+        },
+        {
+          "part": "RF",
+          "frame": 13
+        },
+        {
+          "part": "RF",
+          "frame": 13
+        },
+        {
+          "part": "LF",
+          "frame": 33
+        },
+        {
+          "part": "LF",
+          "frame": 33
+        },
+        {
+          "part": "LF",
+          "frame": 33
+        },
+        {
+          "part": "LH",
+          "frame": 36
+        },
+        {
+          "part": "LH",
+          "frame": 36
+        },
+        {
+          "part": "LH",
+          "frame": 36
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RH",
+          "frame": 41
+        },
+        {
+          "part": "RF",
+          "frame": 57
+        },
+        {
+          "part": "RF",
+          "frame": 57
+        },
+        {
+          "part": "RF",
+          "frame": 57
+        },
+        {
+          "part": "RH",
+          "frame": 58
+        },
+        {
+          "part": "RH",
+          "frame": 58
+        },
+        {
+          "part": "RH",
+          "frame": 58
+        },
+        {
+          "part": "LH",
+          "frame": 61
+        },
+        {
+          "part": "LH",
+          "frame": 61
+        },
+        {
+          "part": "LH",
+          "frame": 61
+        },
+        {
+          "part": "LF",
+          "frame": 95
+        },
+        {
+          "part": "LF",
+          "frame": 95
+        },
+        {
+          "part": "LF",
+          "frame": 95
+        },
+        {
+          "part": "LF",
+          "frame": 132
+        },
+        {
+          "part": "LF",
+          "frame": 132
+        },
+        {
+          "part": "LF",
+          "frame": 132
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "LH",
+          "frame": 137
+        },
+        {
+          "part": "RH",
+          "frame": 142
+        },
+        {
+          "part": "RH",
+          "frame": 142
+        },
+        {
+          "part": "RH",
+          "frame": 142
+        },
+        {
+          "part": "LF",
+          "frame": 143
+        },
+        {
+          "part": "LF",
+          "frame": 143
+        },
+        {
+          "part": "LF",
+          "frame": 143
+        },
+        {
+          "part": "LH",
+          "frame": 147
+        },
+        {
+          "part": "LH",
+          "frame": 147
+        },
+        {
+          "part": "LH",
+          "frame": 147
+        },
+        {
+          "part": "RF",
+          "frame": 156
+        },
+        {
+          "part": "RF",
+          "frame": 156
+        },
+        {
+          "part": "RF",
+          "frame": 156
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "LF",
+          "frame": 176
+        },
+        {
+          "part": "RF",
+          "frame": 188
+        },
+        {
+          "part": "RF",
+          "frame": 188
+        },
+        {
+          "part": "RF",
+          "frame": 188
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RH",
+          "frame": 206
+        },
+        {
+          "part": "RF",
+          "frame": 211
+        },
+        {
+          "part": "RF",
+          "frame": 211
+        },
+        {
+          "part": "RF",
+          "frame": 211
+        },
+        {
+          "part": "LF",
+          "frame": 216
+        },
+        {
+          "part": "LF",
+          "frame": 216
+        },
+        {
+          "part": "LF",
+          "frame": 216
+        },
+        {
+          "part": "LF",
+          "frame": 257
+        },
+        {
+          "part": "LF",
+          "frame": 257
+        },
+        {
+          "part": "LF",
+          "frame": 257
+        },
+        {
+          "part": "LF",
+          "frame": 279
+        },
+        {
+          "part": "LF",
+          "frame": 279
+        },
+        {
+          "part": "LF",
+          "frame": 279
+        }
+      ]
+    },
+    "why": "Triplicating each event gives precision 1/3 and recall 1, hence F1 of 1/2 at both tolerances."
+  },
+  {
+    "id": "g1_contact_recovery/C",
+    "points": 0,
+    "answer": {
+      "events": []
+    },
+    "why": "All reference events are missed."
+  }
+]

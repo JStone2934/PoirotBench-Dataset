@@ -1,0 +1,58 @@
+{
+  "task": "g1_contact_recovery",
+  "title": "Reconstructing hand and foot contacts from an onboard camera",
+  "version": "1.0.1",
+  "category": "reconstruct",
+  "grading": "automatic",
+  "partial_credit": true,
+  "difficulty": "Three equally weighted motions. A single torso camera sees the terrain but frequently loses sight of the hands and feet. The clips include loss of balance and recovery.",
+  "solution": "Track ladder edges and floor boundaries to recover camera motion. Use relative arrest and reversal of visible hands and feet, sudden changes of viewpoint and the order of load transfer to infer contact onsets. Check candidates for sliding and short recontacts.",
+  "sources": "LUO Junshi supplied simulated Unitree G1 motions with ACP-based control in MuJoCo 3.16.0. The inputs replay recorded poses and two ladder layouts. Independent references come from the 500 Hz contact logs. The trial records contain the task prompt and Codex outputs for both runs. The simulation log alone determines the answer key.",
+  "reuse_terms": "LUO Junshi authorizes public release, reuse and redistribution of all submitted materials for PoirotBench, including rendered media, evidence extracts, labels, code and pilot answers. Retain the contributor credit. This permission covers the submitted files only.",
+  "privacy": "Synthetic environments and robot. The clips and images contain no people, personal footage or audio. Public attribution is intentional. Solver files omit source IDs and private paths.",
+  "cleared_for_release": true,
+  "scoring_command": "python3 -B grading/g1_contact_recovery/score.py examples",
+  "grading_files": [
+    "grading/g1_contact_recovery/score.py",
+    "grading/g1_contact_recovery/evidence.py",
+    "grading/g1_contact_recovery/export_case.py",
+    "grading/g1_contact_recovery/pilot_62.jsonl",
+    "grading/g1_contact_recovery/pilot_63.jsonl",
+    "grading/g1_contact_recovery/agent_trials.py"
+  ],
+  "cases": [
+    {
+      "case": "A",
+      "inputs": [
+        "onboard.mp4",
+        "terrain.png"
+      ],
+      "weight": 1,
+      "prompt_language": "en",
+      "condition": "onboard_rgb_static_terrain",
+      "note": "Use an independent session for this trajectory."
+    },
+    {
+      "case": "B",
+      "inputs": [
+        "onboard.mp4",
+        "terrain.png"
+      ],
+      "weight": 1,
+      "prompt_language": "en",
+      "condition": "onboard_rgb_static_terrain",
+      "note": "Use an independent session for this trajectory."
+    },
+    {
+      "case": "C",
+      "inputs": [
+        "onboard.mp4",
+        "terrain.png"
+      ],
+      "weight": 1,
+      "prompt_language": "en",
+      "condition": "onboard_rgb_static_terrain",
+      "note": "Use an independent session for this trajectory."
+    }
+  ]
+}

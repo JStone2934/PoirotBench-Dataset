@@ -1,0 +1,9 @@
+Reconstruct the contact onsets of a humanoid climbing a ladder. The file onboard.mp4 is a simulated torso-fixed RGB view, pitched 47.6 degrees down with a horizontal field of view of 69.4 degrees. It runs for 6 seconds at 50 frames per second. Frame indices are zero-based, 0–299. Frame f is sampled at 20f milliseconds. The still image terrain.png shows the layout from outside. Cyan marks the robot's own left hand and foot. Orange marks its right hand and foot. Parts can leave the field of view. Infer the contacts throughout the original motion.
+
+Find every frame at which the left hand (LH), right hand (RH), left foot (LF) or right foot (RF) starts touching the external environment. Any touch counts, including a light touch or a brief graze. A near miss does not count. Exclude contacts between parts of the robot itself.
+
+Report only the start of each contact. Do not report end frames or count a contact already in progress at the beginning. Count a touch no matter how briefly it lasts. If the same body part separates and then touches again after less than 80 milliseconds (4 frames) of continuous absence of contact, merge the touches and use the earliest onset. Different parts may touch simultaneously.
+
+For an onset between two frames, give the later frame. Events are matched one to one for the same part at two inclusive time tolerances, 2 frames and 4 frames. The score is 100 times the equally weighted mean of the two event F1 scores. Duplicate predictions still count toward the number of predictions.
+
+Return only a JSON array in chronological order. Each item has frame (an integer from 0 to 299) and part (one of LH, RH, LF, RF). If there are no new contacts, return [].

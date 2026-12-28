@@ -1,0 +1,101 @@
+{
+  "id": "g1_contact_recovery/B",
+  "answer": {
+    "events": [
+      {
+        "part": "RF",
+        "frame": 21
+      },
+      {
+        "part": "RH",
+        "frame": 44
+      },
+      {
+        "part": "LF",
+        "frame": 50
+      },
+      {
+        "part": "RF",
+        "frame": 66
+      },
+      {
+        "part": "LF",
+        "frame": 98
+      },
+      {
+        "part": "RF",
+        "frame": 107
+      },
+      {
+        "part": "LF",
+        "frame": 117
+      },
+      {
+        "part": "LF",
+        "frame": 122
+      },
+      {
+        "part": "RF",
+        "frame": 127
+      },
+      {
+        "part": "RH",
+        "frame": 131
+      },
+      {
+        "part": "LF",
+        "frame": 141
+      },
+      {
+        "part": "RH",
+        "frame": 145
+      },
+      {
+        "part": "LH",
+        "frame": 156
+      },
+      {
+        "part": "RF",
+        "frame": 163
+      },
+      {
+        "part": "LF",
+        "frame": 176
+      },
+      {
+        "part": "LF",
+        "frame": 187
+      },
+      {
+        "part": "LF",
+        "frame": 210
+      },
+      {
+        "part": "RF",
+        "frame": 212
+      },
+      {
+        "part": "RH",
+        "frame": 214
+      },
+      {
+        "part": "LF",
+        "frame": 255
+      },
+      {
+        "part": "LF",
+        "frame": 276
+      }
+    ]
+  },
+  "evidence": [
+    "evidence.md",
+    "pairs.csv",
+    "contact_500hz.csv",
+    "agent_trial.md",
+    "first_63.json",
+    "first_62.json",
+    "repeat_63.json",
+    "repeat_62.json"
+  ]
+}
